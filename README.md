@@ -112,7 +112,9 @@ int main()
 
 # Output:
 Value of Macro Constant PI = 3.141590
+
 Value of Constant Variable DAYS = 7
+
 <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/a8b54cb0-31f6-4425-8ca0-95747ff6b4a3" />
 
 
@@ -139,26 +141,35 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+
 #include <stdio.h>
 
 int main()
+
 {
+
     int age = 18;
     float percentage = 95.8f;
     double pi = 3.1415926535;
     char grade = 'A';
+
     printf("Integer value: %d\n", age);
     printf("Float value: %f\n", percentage);
     printf("Double value: %lf\n", pi);
     printf("Character value: %c\n", grade);
+
     return 0;
 }
 
 # Output:
 Integer value: 18
+
 Float value: 95.800003
+
 Double value: 3.141593
+
 Character value: A
+
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4531657f-d71d-4823-8ff3-c6d0254e33fa" />
 
@@ -204,18 +215,24 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+
 #include <stdio.h>
 
 int main()
+
 {
+
     int a, b;
+
     printf("Enter two integers: ");
     scanf("%d %d", &a, &b);
+
     // Arithmetic Operations
     printf("\nArithmetic Operations:\n");
     printf("Addition = %d\n", a + b);
     printf("Subtraction = %d\n", a - b);
     printf("Multiplication = %d\n", a * b);
+
     if (b != 0)
     {
         printf("Division = %d\n", a / b);
@@ -225,6 +242,7 @@ int main()
     {
         printf("Division and Remainder are not possible.\n");
     }
+
     // Bitwise Operations
     printf("\nBitwise Operations:\n");
     printf("AND = %d\n", a & b);
@@ -234,24 +252,37 @@ int main()
     printf("Right Shift (a >> b) = %d\n", a >> b);
     printf("NOT of a = %d\n", ~a);
     printf("NOT of b = %d\n", ~b);
+
     return 0;
 }
 
 # Output:
 Arithmetic Operations:
+
 Addition = 12
+
 Subtraction = 8
+
 Multiplication = 20
+
 Division = 5
+
 Remainder = 0
 
 Bitwise Operations:
+
 AND = 2
+
 OR = 10
+
 XOR = 8
+
 Left Shift (a << b) = 40
+
 Right Shift (a >> b) = 2
+
 NOT of a = -11
+
 NOT of b = -3
 
 <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/a4f7ce71-8f13-4dfe-8d81-f2ba3aa144d9" />
@@ -301,13 +332,18 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+
 #include <stdio.h>
 
 int main()
+
 {
+
     char ch;
+
     printf("Enter a character: ");
     scanf("%c", &ch);
+
     (ch >= '0' && ch <= '9') ?
         printf("Digit\n") :
     ((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z')) ?
@@ -315,12 +351,16 @@ int main()
           ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U') ?
           printf("Vowel\n") : printf("Consonant\n")) :
         printf("Special Symbol\n");
+
     return 0;
 }
 
 # Output:
+
 Enter a character: A
+
 Vowel
+
 <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/242b464e-5c4d-4143-9156-f410c801ec3d" />
 
 
