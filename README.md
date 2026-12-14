@@ -29,7 +29,9 @@ To build a C program that prints integer, float,character, and string literals o
 #include <stdio.h>
 
 int main()
+
 {
+
     printf("Integer literal: %d\n", 10);
     printf("Size of integer: %zu bytes\n\n", sizeof(10));
     
