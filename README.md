@@ -32,12 +32,16 @@ int main()
 {
     printf("Integer literal: %d\n", 10);
     printf("Size of integer: %zu bytes\n\n", sizeof(10));
+    
     printf("Float literal: %f\n", 3.14f);
     printf("Size of float: %zu bytes\n\n", sizeof(3.14f));
+    
     printf("Character literal: %c\n", 'A');
     printf("Size of character: %zu byte\n\n", sizeof('A'));
+    
     printf("String literal: %s\n", "Hello C");
     printf("Size of string: %zu bytes\n", sizeof("Hello C"));
+    
     return 0;
 }
 
