@@ -103,8 +103,10 @@ Thus, the program was implemented and executed successfully, and the required ou
 int main()
 {
     const int DAYS = 7;
+
     printf("Value of Macro Constant PI = %f\n", PI);
     printf("Value of Constant Variable DAYS = %d\n", DAYS);
+
     return 0;
 }
 
